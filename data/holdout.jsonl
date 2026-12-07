@@ -1,0 +1,42 @@
+{"id": "h01", "text": "jogoo 2kg unga", "sku": "SKU001", "tag": "abbreviated"}
+{"id": "h02", "text": "Jog00 unga 2kg", "sku": "SKU001", "tag": "noisy"}
+{"id": "h03", "text": "pembe ugali flour 2kg", "sku": "SKU003", "tag": "clean"}
+{"id": "h04", "text": "soko maize meal 2 kilo", "sku": "SKU004", "tag": "clean"}
+{"id": "h05", "text": "exe unga ngano kilo mbili", "sku": "SKU005", "tag": "swahili"}
+{"id": "h06", "text": "pembe ngano 2kg", "sku": "SKU006", "tag": "abbreviated"}
+{"id": "h07", "text": "murnias sugar 1kg", "sku": "SKU007", "tag": "noisy"}
+{"id": "h08", "text": "sukari ya mumias kilo moja", "sku": "SKU007", "tag": "swahili"}
+{"id": "h09", "text": "sukari kabras 1 kilo", "sku": "SKU009", "tag": "swahili"}
+{"id": "h10", "text": "mumias sugar 50kg sack", "sku": "SKU011", "tag": "clean"}
+{"id": "h11", "text": "fresh fri 1L", "sku": "SKU012", "tag": "abbreviated"}
+{"id": "h12", "text": "fresh fri mafuta lita 3", "sku": "SKU013", "tag": "swahili"}
+{"id": "h13", "text": "Fresh Fri 5 ltr", "sku": "SKU014", "tag": "noisy"}
+{"id": "h14", "text": "rina 1 lita", "sku": "SKU016", "tag": "swahili"}
+{"id": "h15", "text": "kimbo 1 kilo", "sku": "SKU017", "tag": "abbreviated"}
+{"id": "h16", "text": "cowboy 500g", "sku": "SKU018", "tag": "abbreviated"}
+{"id": "h17", "text": "blueband siagi nusu kilo", "sku": "SKU019", "tag": "swahili"}
+{"id": "h18", "text": "pishori mchele 2 kilo", "sku": "SKU022", "tag": "swahili"}
+{"id": "h19", "text": "basmati 1kg", "sku": "SKU023", "tag": "abbreviated"}
+{"id": "h20", "text": "kensalt salt", "sku": "SKU024", "tag": "abbreviated"}
+{"id": "h21", "text": "royco 200g", "sku": "SKU025", "tag": "abbreviated"}
+{"id": "h22", "text": "omo 500 g", "sku": "SKU027", "tag": "abbreviated"}
+{"id": "h23", "text": "ariel 1 kilo", "sku": "SKU028", "tag": "abbreviated"}
+{"id": "h24", "text": "menengai soap bar", "sku": "SKU029", "tag": "abbreviated"}
+{"id": "h25", "text": "protex 150g", "sku": "SKU031", "tag": "abbreviated"}
+{"id": "h26", "text": "fresh milk brookside half litre", "sku": "SKU032", "tag": "clean"}
+{"id": "h27", "text": "brookside uht 1 litre", "sku": "SKU033", "tag": "clean"}
+{"id": "h28", "text": "santa lucia makaroni", "sku": "SKU035", "tag": "swahili"}
+{"id": "h29", "text": "nescafe classic", "sku": "SKU036", "tag": "abbreviated"}
+{"id": "h30", "text": "colgate dawa ya meno", "sku": "SKU037", "tag": "swahili"}
+{"id": "h31", "text": "rosecoco beans", "sku": "SKU040", "tag": "clean"}
+{"id": "h32", "text": "green grams kilo", "sku": "SKU041", "tag": "clean"}
+{"id": "h33", "text": "superloaf", "sku": "SKU042", "tag": "abbreviated"}
+{"id": "h34", "text": "coca cola crate", "sku": "SKU043", "tag": "clean"}
+{"id": "h35", "text": "pembe unga 2kg", "sku": null, "tag": "ambiguous"}
+{"id": "h36", "text": "kabras sukari", "sku": null, "tag": "ambiguous"}
+{"id": "h37", "text": "santa lucia 400g", "sku": null, "tag": "ambiguous"}
+{"id": "h38", "text": "brookside maziwa", "sku": null, "tag": "ambiguous"}
+{"id": "h39", "text": "pampers diapers", "sku": null, "tag": "unknown"}
+{"id": "h40", "text": "azam juice 1L", "sku": null, "tag": "unknown"}
+{"id": "h41", "text": "ketepa 1kg tea", "sku": null, "tag": "unknown"}
+{"id": "h42", "text": "kimbo 5kg", "sku": null, "tag": "unknown"}

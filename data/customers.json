@@ -1,0 +1,62 @@
+[
+    {
+        "id": "C001",
+        "name": "Mama Njeri",
+        "owner_names": [
+            "Njeri Wanjiru"
+        ],
+        "phones": [
+            "0712000001"
+        ],
+        "language": "sw",
+        "credit_limit": 15000
+    },
+    {
+        "id": "C002",
+        "name": "Baraka General Store",
+        "owner_names": [
+            "Baraka Otieno"
+        ],
+        "phones": [
+            "0711000002"
+        ],
+        "language": "en",
+        "credit_limit": 25000
+    },
+    {
+        "id": "C003",
+        "name": "Otieno Mini Mart",
+        "owner_names": [
+            "Peter Otieno"
+        ],
+        "phones": [
+            "0733000003"
+        ],
+        "language": "en",
+        "credit_limit": 8000
+    },
+    {
+        "id": "C004",
+        "name": "Wanjiku Duka",
+        "owner_names": [
+            "Wanjiku Muthoni"
+        ],
+        "phones": [
+            "0722000004"
+        ],
+        "language": "sw",
+        "credit_limit": 12000
+    },
+    {
+        "id": "C005",
+        "name": "Amina Kioski",
+        "owner_names": [
+            "Amina Hassan"
+        ],
+        "phones": [
+            "0700000005"
+        ],
+        "language": "sw",
+        "credit_limit": 10000
+    }
+]

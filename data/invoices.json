@@ -1,0 +1,214 @@
+[
+    {
+        "id": "INV-0901",
+        "customer_id": "C002",
+        "issued_on": "2026-10-10",
+        "paid": 4370,
+        "lines": [
+            {
+                "sku": "SKU001",
+                "quantity": 6,
+                "unit_price": 205
+            },
+            {
+                "sku": "SKU008",
+                "quantity": 4,
+                "unit_price": 315
+            },
+            {
+                "sku": "SKU013",
+                "quantity": 2,
+                "unit_price": 940
+            }
+        ]
+    },
+    {
+        "id": "INV-0902",
+        "customer_id": "C002",
+        "issued_on": "2026-10-24",
+        "paid": 4370,
+        "lines": [
+            {
+                "sku": "SKU001",
+                "quantity": 6,
+                "unit_price": 205
+            },
+            {
+                "sku": "SKU008",
+                "quantity": 4,
+                "unit_price": 315
+            },
+            {
+                "sku": "SKU013",
+                "quantity": 2,
+                "unit_price": 940
+            }
+        ]
+    },
+    {
+        "id": "INV-0903",
+        "customer_id": "C002",
+        "issued_on": "2026-11-07",
+        "paid": 4370,
+        "lines": [
+            {
+                "sku": "SKU001",
+                "quantity": 6,
+                "unit_price": 205
+            },
+            {
+                "sku": "SKU008",
+                "quantity": 4,
+                "unit_price": 315
+            },
+            {
+                "sku": "SKU013",
+                "quantity": 2,
+                "unit_price": 940
+            }
+        ]
+    },
+    {
+        "id": "INV-0950",
+        "customer_id": "C005",
+        "issued_on": "2026-11-02",
+        "paid": 1550,
+        "lines": [
+            {
+                "sku": "SKU041",
+                "quantity": 5,
+                "unit_price": 220
+            },
+            {
+                "sku": "SKU024",
+                "quantity": 10,
+                "unit_price": 45
+            }
+        ]
+    },
+    {
+        "id": "INV-1001",
+        "customer_id": "C001",
+        "issued_on": "2026-11-10",
+        "paid": 0,
+        "lines": [
+            {
+                "sku": "SKU011",
+                "quantity": 1,
+                "unit_price": 7400
+            },
+            {
+                "sku": "SKU024",
+                "quantity": 12,
+                "unit_price": 45
+            },
+            {
+                "sku": "SKU039",
+                "quantity": 6,
+                "unit_price": 10
+            }
+        ]
+    },
+    {
+        "id": "INV-1002",
+        "customer_id": "C001",
+        "issued_on": "2026-11-27",
+        "paid": 0,
+        "lines": [
+            {
+                "sku": "SKU012",
+                "quantity": 10,
+                "unit_price": 330
+            },
+            {
+                "sku": "SKU001",
+                "quantity": 10,
+                "unit_price": 205
+            },
+            {
+                "sku": "SKU027",
+                "quantity": 4,
+                "unit_price": 140
+            },
+            {
+                "sku": "SKU039",
+                "quantity": 9,
+                "unit_price": 10
+            }
+        ]
+    },
+    {
+        "id": "INV-1003",
+        "customer_id": "C002",
+        "issued_on": "2026-11-20",
+        "paid": 0,
+        "lines": [
+            {
+                "sku": "SKU026",
+                "quantity": 10,
+                "unit_price": 270
+            },
+            {
+                "sku": "SKU030",
+                "quantity": 8,
+                "unit_price": 75
+            },
+            {
+                "sku": "SKU039",
+                "quantity": 20,
+                "unit_price": 10
+            }
+        ]
+    },
+    {
+        "id": "INV-1004",
+        "customer_id": "C003",
+        "issued_on": "2026-11-20",
+        "paid": 0,
+        "lines": [
+            {
+                "sku": "SKU013",
+                "quantity": 3,
+                "unit_price": 940
+            },
+            {
+                "sku": "SKU008",
+                "quantity": 10,
+                "unit_price": 315
+            },
+            {
+                "sku": "SKU027",
+                "quantity": 8,
+                "unit_price": 140
+            },
+            {
+                "sku": "SKU039",
+                "quantity": 11,
+                "unit_price": 10
+            }
+        ]
+    },
+    {
+        "id": "INV-1005",
+        "customer_id": "C004",
+        "issued_on": "2026-12-01",
+        "paid": 0,
+        "lines": [
+            {
+                "sku": "SKU013",
+                "quantity": 3,
+                "unit_price": 940
+            },
+            {
+                "sku": "SKU007",
+                "quantity": 8,
+                "unit_price": 160
+            },
+            {
+                "sku": "SKU039",
+                "quantity": 10,
+                "unit_price": 10
+            }
+        ]
+    }
+]

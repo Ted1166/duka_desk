@@ -1,0 +1,391 @@
+{
+  "embed_model": "BAAI/bge-m3",
+  "rerank_model": "Qwen/Qwen3-Reranker-4B",
+  "rerank_instruction": "Given a shop owner's message naming a product, find the catalog item with the same brand, product type and pack size",
+  "top_k": 6,
+  "results": {
+    "dense_only": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [],
+      "total": 60,
+      "ungraded": 9,
+      "top1": 0.9666666666666667,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 58,
+      "mean_confidence_correct": 0.8979472429583167,
+      "mean_confidence_wrong": 0.5678530237073175,
+      "by_tag": {
+        "abbreviated": {
+          "n": 13,
+          "top1": 0.9230769230769231
+        },
+        "clean": {
+          "n": 5,
+          "top1": 1.0
+        },
+        "noisy": {
+          "n": 8,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 34,
+          "top1": 0.9705882352941176
+        }
+      },
+      "errors": [
+        {
+          "id": "t40",
+          "text": "kimbo kilo moja",
+          "expected": "SKU017",
+          "predicted": "SKU041",
+          "confidence": 0.7574
+        },
+        {
+          "id": "t47",
+          "text": "omo kilo 1",
+          "expected": "SKU026",
+          "predicted": "SKU041",
+          "confidence": 0.3783
+        }
+      ],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 1.0,
+          "precision": 0.8405797101449275
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.9420289855072463,
+          "precision": 0.8769230769230769
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.8840579710144928,
+          "precision": 0.8852459016393442
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.8405797101449275,
+          "precision": 0.9137931034482759
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.8115942028985508,
+          "precision": 0.9285714285714286
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.6956521739130435,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.6231884057971014,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.7620364329359729,
+        "coverage": 0.7246376811594203
+      }
+    },
+    "reranker": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [],
+      "total": 60,
+      "ungraded": 9,
+      "top1": 0.9833333333333333,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 59,
+      "mean_confidence_correct": 0.7440777691171957,
+      "mean_confidence_wrong": 0.34104150948050155,
+      "by_tag": {
+        "abbreviated": {
+          "n": 13,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 5,
+          "top1": 1.0
+        },
+        "noisy": {
+          "n": 8,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 34,
+          "top1": 0.9705882352941176
+        }
+      },
+      "errors": [
+        {
+          "id": "t35",
+          "text": "fresh fri tatu lita",
+          "expected": "SKU013",
+          "predicted": "SKU012",
+          "confidence": 0.341
+        }
+      ],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 0.927536231884058,
+          "precision": 0.875
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.7681159420289855,
+          "precision": 0.9433962264150944
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.6956521739130435,
+          "precision": 0.9583333333333334
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.5072463768115942,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.4782608695652174,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.4492753623188406,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.43478260869565216,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.5029361539742762,
+        "coverage": 0.6521739130434783
+      }
+    },
+    "dense_normalised": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [],
+      "total": 60,
+      "ungraded": 9,
+      "top1": 1.0,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 60,
+      "mean_confidence_correct": 0.91340056767044,
+      "mean_confidence_wrong": null,
+      "by_tag": {
+        "abbreviated": {
+          "n": 13,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 5,
+          "top1": 1.0
+        },
+        "noisy": {
+          "n": 8,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 34,
+          "top1": 1.0
+        }
+      },
+      "errors": [],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 1.0,
+          "precision": 0.8695652173913043
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 1.0,
+          "precision": 0.8695652173913043
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.8985507246376812,
+          "precision": 0.9193548387096774
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.8260869565217391,
+          "precision": 0.9473684210526315
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.782608695652174,
+          "precision": 0.9814814814814815
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.7536231884057971,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.6811594202898551,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.7778959398614824,
+        "coverage": 0.7681159420289855
+      }
+    },
+    "dense_sized": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [],
+      "total": 60,
+      "ungraded": 9,
+      "top1": 1.0,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 60,
+      "mean_confidence_correct": 0.9229277833961641,
+      "mean_confidence_wrong": null,
+      "by_tag": {
+        "abbreviated": {
+          "n": 13,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 5,
+          "top1": 1.0
+        },
+        "noisy": {
+          "n": 8,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 34,
+          "top1": 1.0
+        }
+      },
+      "errors": [],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 1.0,
+          "precision": 0.8695652173913043
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 1.0,
+          "precision": 0.8695652173913043
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.9130434782608695,
+          "precision": 0.9206349206349206
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.8405797101449275,
+          "precision": 0.9310344827586207
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.7971014492753623,
+          "precision": 0.9636363636363636
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.7536231884057971,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.7101449275362319,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.778223066027667,
+        "coverage": 0.7681159420289855
+      }
+    },
+    "reranker_normalised": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [],
+      "total": 60,
+      "ungraded": 9,
+      "top1": 1.0,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 60,
+      "mean_confidence_correct": 0.7549419377815687,
+      "mean_confidence_wrong": null,
+      "by_tag": {
+        "abbreviated": {
+          "n": 13,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 5,
+          "top1": 1.0
+        },
+        "noisy": {
+          "n": 8,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 34,
+          "top1": 1.0
+        }
+      },
+      "errors": [],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 0.927536231884058,
+          "precision": 0.890625
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.7971014492753623,
+          "precision": 0.9454545454545454
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.6956521739130435,
+          "precision": 0.9583333333333334
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.5507246376811594,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.4782608695652174,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.4782608695652174,
+          "precision": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.463768115942029,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.5006595252148944,
+        "coverage": 0.6666666666666666
+      }
+    }
+  }
+}

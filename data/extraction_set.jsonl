@@ -1,0 +1,39 @@
+{"id": "e01", "text": "Habari, nataka unga ya Jogoo 2kg paketi tatu na sukari ya Mumias 2kg mbili", "intent": "order", "lines": [{"sku": "SKU001", "quantity": 3}, {"sku": "SKU008", "quantity": 2}], "tag": "swahili"}
+{"id": "e02", "text": "send 10 x Jogoo unga 2kg and 6 x Fresh Fri 3L", "intent": "order", "lines": [{"sku": "SKU001", "quantity": 10}, {"sku": "SKU013", "quantity": 6}], "tag": "english"}
+{"id": "e03", "text": "1. Omo 1kg - 5\n2. Geisha soap - 12\n3. Ketepa pride 250g - 4", "intent": "order", "lines": [{"sku": "SKU026", "quantity": 5}, {"sku": "SKU030", "quantity": 12}, {"sku": "SKU020", "quantity": 4}], "tag": "list"}
+{"id": "e04", "text": "Unga jogoo 2kg - 3\nSukari mumias 1kg - 2\nOmo 500g - 4\nFresh Fri 3L - 1", "intent": "order", "lines": [{"sku": "SKU001", "quantity": 3}, {"sku": "SKU007", "quantity": 2}, {"sku": "SKU027", "quantity": 4}, {"sku": "SKU013", "quantity": 1}], "tag": "list"}
+{"id": "e05", "text": "send the usual", "intent": "usual", "lines": [], "tag": "usual"}
+{"id": "e06", "text": "Kama kawaida tafadhali", "intent": "usual", "lines": [], "tag": "usual"}
+{"id": "e07", "text": "the usual plus 2 omo 1kg", "intent": "usual", "lines": [{"sku": "SKU026", "quantity": 2}], "tag": "usual"}
+{"id": "e08", "text": "Habari za asubuhi", "intent": "other", "lines": [], "tag": "chatter"}
+{"id": "e09", "text": "ketepa 250", "intent": "order", "lines": [{"sku": "SKU020", "quantity": null}], "tag": "noquantity"}
+{"id": "e10", "text": "unga ya jogoo 2kg 3", "intent": "order", "lines": [{"sku": "SKU001", "quantity": 3}], "tag": "swahili"}
+{"id": "e11", "text": "3 sukari mumias 2kg", "intent": "order", "lines": [{"sku": "SKU008", "quantity": 3}], "tag": "english"}
+{"id": "e12", "text": "Fresh Fri 3 lita x4", "intent": "order", "lines": [{"sku": "SKU013", "quantity": 4}], "tag": "swahili"}
+{"id": "e13", "text": "mumias sugar 2kg - 10 bags", "intent": "order", "lines": [{"sku": "SKU008", "quantity": 10}], "tag": "english"}
+{"id": "e14", "text": "Please send 5 packets of kimbo 1kg", "intent": "order", "lines": [{"sku": "SKU017", "quantity": 5}], "tag": "english"}
+{"id": "e15", "text": "nipe omo 500g mbili, geisha soap tano na ketepa pride 250g moja", "intent": "order", "lines": [{"sku": "SKU027", "quantity": 2}, {"sku": "SKU030", "quantity": 5}, {"sku": "SKU020", "quantity": 1}], "tag": "swahili"}
+{"id": "e16", "text": "kimbo 1kg 2, blue band 500g 3", "intent": "order", "lines": [{"sku": "SKU017", "quantity": 2}, {"sku": "SKU019", "quantity": 3}], "tag": "multi"}
+{"id": "e17", "text": "Hello boss, kindly deliver 12 omo 1kg and 6 ariel 1kg tomorrow", "intent": "order", "lines": [{"sku": "SKU026", "quantity": 12}, {"sku": "SKU028", "quantity": 6}], "tag": "chatter"}
+{"id": "e18", "text": "sukari mumias kilo mbili tatu", "intent": "order", "lines": [{"sku": "SKU008", "quantity": 3}], "tag": "swahili"}
+{"id": "e19", "text": "maziwa ya brookside nusu lita 6", "intent": "order", "lines": [{"sku": "SKU032", "quantity": 6}], "tag": "swahili"}
+{"id": "e20", "text": "fresh fri 1 litre 24", "intent": "order", "lines": [{"sku": "SKU012", "quantity": 24}], "tag": "english"}
+{"id": "e21", "text": "unga wa ngano pembe 2kg 6", "intent": "order", "lines": [{"sku": "SKU006", "quantity": 6}], "tag": "swahili"}
+{"id": "e22", "text": "Naomba mafuta ya kupikia fresh fri lita tano mbili", "intent": "order", "lines": [{"sku": "SKU014", "quantity": 2}], "tag": "swahili"}
+{"id": "e23", "text": "pishori rice 2kg x3 and basmati rice 1kg x2", "intent": "order", "lines": [{"sku": "SKU022", "quantity": 3}, {"sku": "SKU023", "quantity": 2}], "tag": "english"}
+{"id": "e24", "text": "Habari, tuma sabuni ya menengai 1kg kumi na geisha soap nane tafadhali asante", "intent": "order", "lines": [{"sku": "SKU029", "quantity": 10}, {"sku": "SKU030", "quantity": 8}], "tag": "chatter"}
+{"id": "e25", "text": "jogoo 2kg unga, 5", "intent": "order", "lines": [{"sku": "SKU001", "quantity": 5}], "tag": "multi"}
+{"id": "e26", "text": "OMO 1KG X 12", "intent": "order", "lines": [{"sku": "SKU026", "quantity": 12}], "tag": "english"}
+{"id": "e27", "text": "ndengu 1 kg - 8, rosecoco beans 1 kg - 6", "intent": "order", "lines": [{"sku": "SKU041", "quantity": 8}, {"sku": "SKU040", "quantity": 6}], "tag": "multi"}
+{"id": "e28", "text": "kensalt chumvi 1 kilo 20 na royco mchuzi mix 200g 10", "intent": "order", "lines": [{"sku": "SKU024", "quantity": 20}, {"sku": "SKU025", "quantity": 10}], "tag": "swahili"}
+{"id": "e29", "text": "Good morning, I need 4 superloaf bread 400g", "intent": "order", "lines": [{"sku": "SKU042", "quantity": 4}], "tag": "chatter"}
+{"id": "e30", "text": "rosy toilet paper 4 roll 3", "intent": "order", "lines": [{"sku": "SKU038", "quantity": 3}], "tag": "english"}
+{"id": "e31", "text": "weka coke 500ml crate 2", "intent": "order", "lines": [{"sku": "SKU043", "quantity": 2}], "tag": "swahili"}
+{"id": "e32", "text": "wanted: santa lucia spaghetti 400g, 6 pcs", "intent": "order", "lines": [{"sku": "SKU034", "quantity": 6}], "tag": "multi"}
+{"id": "e33", "text": "Tafadhali niletee mafuta ya Rina lita 1 mbili", "intent": "order", "lines": [{"sku": "SKU016", "quantity": 2}], "tag": "swahili"}
+{"id": "e34", "text": "Omo 1kg 5, Omo 500g 5", "intent": "order", "lines": [{"sku": "SKU026", "quantity": 5}, {"sku": "SKU027", "quantity": 5}], "tag": "multi"}
+{"id": "e35", "text": "send blue band 500g", "intent": "order", "lines": [{"sku": "SKU019", "quantity": null}], "tag": "noquantity"}
+{"id": "e36", "text": "Aryel unga wa kufulia 1kg 3", "intent": "order", "lines": [{"sku": "SKU028", "quantity": 3}], "tag": "noisy"}
+{"id": "e37", "text": "elianto lita mbili x 6", "intent": "order", "lines": [{"sku": "SKU015", "quantity": 6}], "tag": "swahili"}
+{"id": "e38", "text": "hi", "intent": "other", "lines": [], "tag": "chatter"}
+{"id": "e39", "text": "Same as usual and 3 kensalt salt 1kg", "intent": "usual", "lines": [{"sku": "SKU024", "quantity": 3}], "tag": "usual"}

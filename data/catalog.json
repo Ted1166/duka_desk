@@ -1,0 +1,479 @@
+[
+    {
+        "sku": "SKU001",
+        "name": "Jogoo Maize Flour 2kg",
+        "unit": "bag",
+        "price": 205,
+        "stock": 120,
+        "aliases": [
+            "Jogoo unga wa mahindi 2kg",
+            "Jogoo maize meal 2 kilo",
+            "unga Jogoo kilo mbili"
+        ]
+    },
+    {
+        "sku": "SKU002",
+        "name": "Jogoo Maize Flour 1kg",
+        "unit": "bag",
+        "price": 105,
+        "stock": 150,
+        "aliases": [
+            "Jogoo unga wa mahindi 1kg",
+            "Jogoo maize meal 1 kilo",
+            "unga Jogoo kilo moja"
+        ]
+    },
+    {
+        "sku": "SKU003",
+        "name": "Pembe Maize Flour 2kg",
+        "unit": "bag",
+        "price": 210,
+        "stock": 90,
+        "aliases": [
+            "Pembe unga wa mahindi 2kg",
+            "Pembe maize meal 2 kilo"
+        ]
+    },
+    {
+        "sku": "SKU004",
+        "name": "Soko Maize Meal 2kg",
+        "unit": "bag",
+        "price": 200,
+        "stock": 80,
+        "aliases": [
+            "Soko unga wa mahindi 2kg",
+            "Soko maize flour 2 kilo",
+            "Soko ugali meal"
+        ]
+    },
+    {
+        "sku": "SKU005",
+        "name": "Exe Wheat Flour 2kg",
+        "unit": "bag",
+        "price": 215,
+        "stock": 70,
+        "aliases": [
+            "Exe unga wa ngano 2kg",
+            "Exe all purpose flour 2 kilo"
+        ]
+    },
+    {
+        "sku": "SKU006",
+        "name": "Pembe Wheat Flour 2kg",
+        "unit": "bag",
+        "price": 220,
+        "stock": 65,
+        "aliases": [
+            "Pembe unga wa ngano 2kg",
+            "Pembe all purpose flour 2 kilo"
+        ]
+    },
+    {
+        "sku": "SKU007",
+        "name": "Mumias Sugar 1kg",
+        "unit": "pkt",
+        "price": 160,
+        "stock": 200,
+        "aliases": [
+            "Mumias sukari kilo moja",
+            "Mumias sugar 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU008",
+        "name": "Mumias Sugar 2kg",
+        "unit": "pkt",
+        "price": 315,
+        "stock": 140,
+        "aliases": [
+            "Mumias sukari kilo mbili",
+            "Mumias sugar 2 kilo"
+        ]
+    },
+    {
+        "sku": "SKU009",
+        "name": "Kabras Sugar 1kg",
+        "unit": "pkt",
+        "price": 158,
+        "stock": 180,
+        "aliases": [
+            "Kabras sukari kilo moja",
+            "Kabras sugar 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU010",
+        "name": "Kabras Sugar 2kg",
+        "unit": "pkt",
+        "price": 312,
+        "stock": 130,
+        "aliases": [
+            "Kabras sukari kilo mbili",
+            "Kabras sugar 2 kilo"
+        ]
+    },
+    {
+        "sku": "SKU011",
+        "name": "Mumias Sugar 50kg Bag",
+        "unit": "bag",
+        "price": 7400,
+        "stock": 12,
+        "aliases": [
+            "sukari gunia la kilo 50",
+            "sugar sack 50 kilos",
+            "Mumias sukari gunia"
+        ]
+    },
+    {
+        "sku": "SKU012",
+        "name": "Fresh Fri Cooking Oil 1L",
+        "unit": "btl",
+        "price": 330,
+        "stock": 100,
+        "aliases": [
+            "Fresh Fri mafuta ya kupikia lita 1",
+            "Fresh Fri cooking oil 1 litre"
+        ]
+    },
+    {
+        "sku": "SKU013",
+        "name": "Fresh Fri Cooking Oil 3L",
+        "unit": "btl",
+        "price": 940,
+        "stock": 60,
+        "aliases": [
+            "Fresh Fri mafuta ya kupikia lita 3",
+            "Fresh Fri cooking oil 3 litres"
+        ]
+    },
+    {
+        "sku": "SKU014",
+        "name": "Fresh Fri Cooking Oil 5L",
+        "unit": "btl",
+        "price": 1560,
+        "stock": 30,
+        "aliases": [
+            "Fresh Fri mafuta ya kupikia lita 5",
+            "Fresh Fri cooking oil 5 litres"
+        ]
+    },
+    {
+        "sku": "SKU015",
+        "name": "Elianto Cooking Oil 2L",
+        "unit": "btl",
+        "price": 650,
+        "stock": 45,
+        "aliases": [
+            "Elianto mafuta ya kupikia lita 2",
+            "Elianto cooking oil 2 litres"
+        ]
+    },
+    {
+        "sku": "SKU016",
+        "name": "Rina Cooking Oil 1L",
+        "unit": "btl",
+        "price": 310,
+        "stock": 55,
+        "aliases": [
+            "Rina mafuta ya kupikia lita 1",
+            "Rina vegetable oil 1 litre"
+        ]
+    },
+    {
+        "sku": "SKU017",
+        "name": "Kimbo Cooking Fat 1kg",
+        "unit": "tub",
+        "price": 420,
+        "stock": 40,
+        "aliases": [
+            "Kimbo mafuta ya kupaka kilo 1",
+            "Kimbo cooking fat 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU018",
+        "name": "Cowboy Cooking Fat 500g",
+        "unit": "tub",
+        "price": 240,
+        "stock": 35,
+        "aliases": [
+            "Cowboy mafuta ya kupikia nusu kilo",
+            "Cowboy cooking fat 500 grams"
+        ]
+    },
+    {
+        "sku": "SKU019",
+        "name": "Blue Band Margarine 500g",
+        "unit": "tub",
+        "price": 290,
+        "stock": 60,
+        "aliases": [
+            "Blue Band siagi 500g",
+            "Blue Band margarine half kilo"
+        ]
+    },
+    {
+        "sku": "SKU020",
+        "name": "Ketepa Pride Tea 250g",
+        "unit": "pkt",
+        "price": 150,
+        "stock": 90,
+        "aliases": [
+            "Ketepa Pride majani ya chai 250g",
+            "Ketepa Pride tea leaves"
+        ]
+    },
+    {
+        "sku": "SKU021",
+        "name": "Kericho Gold Tea 250g",
+        "unit": "pkt",
+        "price": 165,
+        "stock": 75,
+        "aliases": [
+            "Kericho Gold majani ya chai 250g",
+            "Kericho Gold tea leaves"
+        ]
+    },
+    {
+        "sku": "SKU022",
+        "name": "Pishori Rice 2kg",
+        "unit": "pkt",
+        "price": 420,
+        "stock": 50,
+        "aliases": [
+            "Pishori mchele kilo 2",
+            "Pishori rice 2 kilo"
+        ]
+    },
+    {
+        "sku": "SKU023",
+        "name": "Basmati Rice 1kg",
+        "unit": "pkt",
+        "price": 260,
+        "stock": 40,
+        "aliases": [
+            "Basmati mchele kilo moja",
+            "Basmati rice 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU024",
+        "name": "Kensalt Table Salt 1kg",
+        "unit": "pkt",
+        "price": 45,
+        "stock": 200,
+        "aliases": [
+            "Kensalt chumvi kilo moja",
+            "Kensalt salt 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU025",
+        "name": "Royco Mchuzi Mix 200g",
+        "unit": "pkt",
+        "price": 95,
+        "stock": 110,
+        "aliases": [
+            "Royco mchuzi mix",
+            "Royco beef flavour cooking mix"
+        ]
+    },
+    {
+        "sku": "SKU026",
+        "name": "Omo Washing Powder 1kg",
+        "unit": "pkt",
+        "price": 270,
+        "stock": 85,
+        "aliases": [
+            "Omo sabuni ya unga kilo moja",
+            "Omo detergent 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU027",
+        "name": "Omo Washing Powder 500g",
+        "unit": "pkt",
+        "price": 140,
+        "stock": 95,
+        "aliases": [
+            "Omo sabuni ya unga nusu kilo",
+            "Omo detergent half kilo"
+        ]
+    },
+    {
+        "sku": "SKU028",
+        "name": "Ariel Washing Powder 1kg",
+        "unit": "pkt",
+        "price": 290,
+        "stock": 60,
+        "aliases": [
+            "Ariel sabuni ya unga kilo moja",
+            "Ariel detergent 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU029",
+        "name": "Menengai Bar Soap 1kg",
+        "unit": "bar",
+        "price": 230,
+        "stock": 70,
+        "aliases": [
+            "Menengai sabuni ya mche kilo moja",
+            "Menengai laundry bar 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU030",
+        "name": "Geisha Bar Soap 225g",
+        "unit": "bar",
+        "price": 75,
+        "stock": 160,
+        "aliases": [
+            "Geisha sabuni ya kuoga",
+            "Geisha bathing soap"
+        ]
+    },
+    {
+        "sku": "SKU031",
+        "name": "Protex Soap 150g",
+        "unit": "bar",
+        "price": 120,
+        "stock": 90,
+        "aliases": [
+            "Protex sabuni ya kuoga",
+            "Protex antibacterial soap"
+        ]
+    },
+    {
+        "sku": "SKU032",
+        "name": "Brookside Fresh Milk 500ml",
+        "unit": "pkt",
+        "price": 65,
+        "stock": 150,
+        "aliases": [
+            "Brookside maziwa mabichi 500ml",
+            "Brookside fresh milk half litre"
+        ]
+    },
+    {
+        "sku": "SKU033",
+        "name": "Brookside Long Life Milk 1L",
+        "unit": "pkt",
+        "price": 130,
+        "stock": 100,
+        "aliases": [
+            "Brookside maziwa ya muda mrefu lita 1",
+            "Brookside UHT milk 1 litre"
+        ]
+    },
+    {
+        "sku": "SKU034",
+        "name": "Santa Lucia Spaghetti 400g",
+        "unit": "pkt",
+        "price": 95,
+        "stock": 120,
+        "aliases": [
+            "Santa Lucia tambi spaghetti 400g",
+            "Santa Lucia pasta spaghetti"
+        ]
+    },
+    {
+        "sku": "SKU035",
+        "name": "Santa Lucia Macaroni 400g",
+        "unit": "pkt",
+        "price": 95,
+        "stock": 110,
+        "aliases": [
+            "Santa Lucia makaroni 400g",
+            "Santa Lucia pasta macaroni"
+        ]
+    },
+    {
+        "sku": "SKU036",
+        "name": "Nescafe Classic 50g",
+        "unit": "jar",
+        "price": 340,
+        "stock": 30,
+        "aliases": [
+            "Nescafe kahawa 50g",
+            "Nescafe instant coffee"
+        ]
+    },
+    {
+        "sku": "SKU037",
+        "name": "Colgate Toothpaste 100ml",
+        "unit": "pc",
+        "price": 150,
+        "stock": 80,
+        "aliases": [
+            "Colgate dawa ya meno 100ml",
+            "Colgate toothpaste"
+        ]
+    },
+    {
+        "sku": "SKU038",
+        "name": "Rosy Toilet Paper 4 Roll",
+        "unit": "pkt",
+        "price": 190,
+        "stock": 70,
+        "aliases": [
+            "Rosy karatasi ya choo roll 4",
+            "Rosy tissue 4 pack"
+        ]
+    },
+    {
+        "sku": "SKU039",
+        "name": "Ndino Matches Box",
+        "unit": "pkt",
+        "price": 10,
+        "stock": 500,
+        "aliases": [
+            "Ndino viberiti",
+            "Ndino matchbox"
+        ]
+    },
+    {
+        "sku": "SKU040",
+        "name": "Rosecoco Beans 1kg",
+        "unit": "pkt",
+        "price": 190,
+        "stock": 60,
+        "aliases": [
+            "Rosecoco maharagwe kilo moja",
+            "Rosecoco beans 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU041",
+        "name": "Green Grams 1kg",
+        "unit": "pkt",
+        "price": 220,
+        "stock": 55,
+        "aliases": [
+            "ndengu kilo moja",
+            "green grams pojo 1 kilo"
+        ]
+    },
+    {
+        "sku": "SKU042",
+        "name": "Superloaf Bread 400g",
+        "unit": "loaf",
+        "price": 65,
+        "stock": 80,
+        "aliases": [
+            "Superloaf mkate 400g",
+            "Superloaf white bread"
+        ]
+    },
+    {
+        "sku": "SKU043",
+        "name": "Coca-Cola 500ml Crate",
+        "unit": "crate",
+        "price": 980,
+        "stock": 25,
+        "aliases": [
+            "Coca-Cola soda crate 500ml",
+            "Coke 500ml kreti"
+        ]
+    }
+]

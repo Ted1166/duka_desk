@@ -1,0 +1,98 @@
+{
+  "extract_model": "urchade/gliner_multi-v2.1",
+  "results": {
+    "rules": {
+      "total": 39,
+      "exact": 1.0,
+      "exact_count": 39,
+      "intent": 1.0,
+      "line_precision": 1.0,
+      "line_recall": 1.0,
+      "by_tag": {
+        "chatter": {
+          "n": 5,
+          "exact": 1.0
+        },
+        "english": {
+          "n": 8,
+          "exact": 1.0
+        },
+        "list": {
+          "n": 2,
+          "exact": 1.0
+        },
+        "multi": {
+          "n": 5,
+          "exact": 1.0
+        },
+        "noisy": {
+          "n": 1,
+          "exact": 1.0
+        },
+        "noquantity": {
+          "n": 2,
+          "exact": 1.0
+        },
+        "swahili": {
+          "n": 12,
+          "exact": 1.0
+        },
+        "usual": {
+          "n": 4,
+          "exact": 1.0
+        }
+      },
+      "errors": []
+    },
+    "ner": {
+      "total": 39,
+      "exact": 0.9743589743589743,
+      "exact_count": 38,
+      "intent": 1.0,
+      "line_precision": 0.9803921568627451,
+      "line_recall": 0.9803921568627451,
+      "by_tag": {
+        "chatter": {
+          "n": 5,
+          "exact": 1.0
+        },
+        "english": {
+          "n": 8,
+          "exact": 0.875
+        },
+        "list": {
+          "n": 2,
+          "exact": 1.0
+        },
+        "multi": {
+          "n": 5,
+          "exact": 1.0
+        },
+        "noisy": {
+          "n": 1,
+          "exact": 1.0
+        },
+        "noquantity": {
+          "n": 2,
+          "exact": 1.0
+        },
+        "swahili": {
+          "n": 12,
+          "exact": 1.0
+        },
+        "usual": {
+          "n": 4,
+          "exact": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "e20",
+          "text": "fresh fri 1 litre 24",
+          "expected": "order [(('SKU012', 24), 1)]",
+          "predicted": "order [(('SKU016', 24), 1)] phrases=['1L']"
+        }
+      ]
+    }
+  }
+}

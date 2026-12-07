@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Duka Desk</title>
+    <meta name="description"
+        content="An agent for a small wholesaler: it reads WhatsApp orders in English and Swahili, matches products, checks stock and credit, reconciles M-Pesa payments, and asks the owner before it commits money.">
+    <meta name="theme-color" content="#040815">
+    <meta property="og:title" content="Duka Desk">
+    <meta property="og:description" content="Agentic order desk for Kenyan wholesalers, built with Superlinked SIE.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="static/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+
+<body>
+    <header class="nav">
+        <div class="brand">
+            <img class="brand-mark" src="static/logo.svg" alt="">
+            <div>
+                <div class="brand-name">Duka Desk</div>
+                <div class="eyebrow">WHOLESALE ORDER DESK</div>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="chip" id="sie-chip">SIE live calls 0</div>
+            <button class="btn ghost" id="reset" type="button">Reset demo</button>
+        </div>
+    </header>
+    <div class="notice">Demo with mock customers and data. Your session is private to you and resets after two hours.
+    </div>
+    <noscript>
+        <div class="notice">This page needs JavaScript to run.</div>
+    </noscript>
+    <main class="layout">
+        <section class="panel inbox">
+            <div class="panel-head">
+                <h3>Inbox</h3>
+                <select id="customer" aria-label="Customer"></select>
+            </div>
+            <div class="log" id="log" aria-live="polite"></div>
+            <div class="quick" id="quick"></div>
+            <div class="composer">
+                <textarea id="text" rows="3" maxlength="1000" placeholder="Type a customer message"
+                    aria-label="Customer message"></textarea>
+                <button class="btn primary" id="send" type="button">Send</button>
+            </div>
+            <div class="attach-row">
+                <button class="btn ghost" id="attach" type="button">Attach a photo of a handwritten list</button>
+                <input type="file" id="photo" accept="image/jpeg,image/png,image/webp" hidden>
+            </div>
+            <div class="eyebrow">DEMO CASES</div>
+            <div class="chips" id="scenarios"></div>
+        </section>
+        <section class="panel decision" id="decision" aria-live="polite"></section>
+        <aside class="side">
+            <section class="panel">
+                <div class="panel-head">
+                    <h3>Customers</h3>
+                </div>
+                <div id="customers"></div>
+            </section>
+            <section class="panel">
+                <div class="panel-head">
+                    <h3>Pipeline trace</h3><span class="chip" id="trace-kind"></span>
+                </div>
+                <ol class="trace" id="trace"></ol>
+            </section>
+            <section class="panel">
+                <div class="panel-head">
+                    <h3>SIE calls, all visitors</h3>
+                </div>
+                <div id="sie"></div>
+            </section>
+        </aside>
+    </main>
+    <footer class="footer eyebrow">BUILT FOR INFER-A-THON WITH SUPERLINKED SIE</footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="static/app.js"></script>
+</body>
+
+</html>

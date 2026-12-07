@@ -1,0 +1,443 @@
+{
+  "embed_model": "BAAI/bge-m3",
+  "rerank_model": "Qwen/Qwen3-Reranker-4B",
+  "rerank_instruction": "Given a shop owner's message naming a product, find the catalog item with the same brand, product type and pack size",
+  "top_k": 6,
+  "results": {
+    "dense_only": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [
+        {
+          "id": "h38",
+          "text": "brookside maziwa",
+          "kind": "ambiguous",
+          "expected": null,
+          "predicted": "SKU032",
+          "confidence": 0.8564
+        }
+      ],
+      "total": 34,
+      "ungraded": 8,
+      "top1": 0.9705882352941176,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 33,
+      "mean_confidence_correct": 0.8976420713641433,
+      "mean_confidence_wrong": 0.6934714185860983,
+      "by_tag": {
+        "abbreviated": {
+          "n": 14,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 8,
+          "top1": 0.875
+        },
+        "noisy": {
+          "n": 3,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 9,
+          "top1": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "h04",
+          "text": "soko maize meal 2 kilo",
+          "expected": "SKU004",
+          "predicted": "SKU003",
+          "confidence": 0.6935
+        }
+      ],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 0.9523809523809523,
+          "precision": 0.825
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.9047619047619048,
+          "precision": 0.8421052631578947
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.8809523809523809,
+          "precision": 0.8378378378378378
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.8095238095238095,
+          "precision": 0.8823529411764706
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.6904761904761905,
+          "precision": 0.9655172413793104
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.6666666666666666,
+          "precision": 0.9642857142857143
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.5714285714285714,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.8932447066998968,
+        "coverage": 0.6190476190476191
+      }
+    },
+    "reranker": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [
+        {
+          "id": "h41",
+          "text": "ketepa 1kg tea",
+          "kind": "unknown",
+          "expected": null,
+          "predicted": "SKU020",
+          "confidence": 0.9997
+        },
+        {
+          "id": "h42",
+          "text": "kimbo 5kg",
+          "kind": "unknown",
+          "expected": null,
+          "predicted": "SKU017",
+          "confidence": 0.9997
+        }
+      ],
+      "total": 34,
+      "ungraded": 8,
+      "top1": 0.9705882352941176,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 33,
+      "mean_confidence_correct": 0.7209868927611464,
+      "mean_confidence_wrong": 0.2846483176465902,
+      "by_tag": {
+        "abbreviated": {
+          "n": 14,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 8,
+          "top1": 0.875
+        },
+        "noisy": {
+          "n": 3,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 9,
+          "top1": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "h03",
+          "text": "pembe ugali flour 2kg",
+          "expected": "SKU003",
+          "predicted": "SKU006",
+          "confidence": 0.2846
+        }
+      ],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 0.8095238095238095,
+          "precision": 0.8529411764705882
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.7142857142857143,
+          "precision": 0.8333333333333334
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.6190476190476191,
+          "precision": 0.8461538461538461
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.5,
+          "precision": 0.9047619047619048
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.4523809523809524,
+          "precision": 0.8947368421052632
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.4523809523809524,
+          "precision": 0.8947368421052632
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.4523809523809524,
+          "precision": 0.8947368421052632
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.9997455290751555,
+        "coverage": 0.2857142857142857
+      }
+    },
+    "dense_normalised": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [],
+      "total": 34,
+      "ungraded": 8,
+      "top1": 0.9705882352941176,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 33,
+      "mean_confidence_correct": 0.9244048566169031,
+      "mean_confidence_wrong": 0.44126265947999543,
+      "by_tag": {
+        "abbreviated": {
+          "n": 14,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 8,
+          "top1": 0.875
+        },
+        "noisy": {
+          "n": 3,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 9,
+          "top1": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "h04",
+          "text": "soko maize meal 2 kilo",
+          "expected": "SKU004",
+          "predicted": "SKU003",
+          "confidence": 0.4413
+        }
+      ],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 0.9761904761904762,
+          "precision": 0.8048780487804879
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.9285714285714286,
+          "precision": 0.8461538461538461
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.8333333333333334,
+          "precision": 0.8857142857142857
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.7857142857142857,
+          "precision": 0.9393939393939394
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.7380952380952381,
+          "precision": 0.967741935483871
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.7142857142857143,
+          "precision": 0.9666666666666667
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.6428571428571429,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.8754963065661311,
+        "coverage": 0.6904761904761905
+      }
+    },
+    "dense_sized": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [],
+      "total": 34,
+      "ungraded": 8,
+      "top1": 0.9705882352941176,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 33,
+      "mean_confidence_correct": 0.9342166126865232,
+      "mean_confidence_wrong": 0.4438329076704498,
+      "by_tag": {
+        "abbreviated": {
+          "n": 14,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 8,
+          "top1": 0.875
+        },
+        "noisy": {
+          "n": 3,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 9,
+          "top1": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "h04",
+          "text": "soko maize meal 2 kilo",
+          "expected": "SKU004",
+          "predicted": "SKU003",
+          "confidence": 0.4438
+        }
+      ],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 1.0,
+          "precision": 0.7857142857142857
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.9285714285714286,
+          "precision": 0.8461538461538461
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.8333333333333334,
+          "precision": 0.8857142857142857
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.8095238095238095,
+          "precision": 0.9117647058823529
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.7380952380952381,
+          "precision": 0.967741935483871
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.7142857142857143,
+          "precision": 0.9666666666666667
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.6666666666666666,
+          "precision": 1.0
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.8872797875525085,
+        "coverage": 0.6904761904761905
+      }
+    },
+    "reranker_normalised": {
+      "accept_threshold": 0.8247,
+      "false_accepts": [
+        {
+          "id": "h42",
+          "text": "kimbo 5kg",
+          "kind": "unknown",
+          "expected": null,
+          "predicted": "SKU017",
+          "confidence": 0.9997
+        }
+      ],
+      "total": 34,
+      "ungraded": 8,
+      "top1": 0.9705882352941176,
+      "top3": 1.0,
+      "top_k": 1.0,
+      "correct": 33,
+      "mean_confidence_correct": 0.7249986472596988,
+      "mean_confidence_wrong": 0.2976679231341191,
+      "by_tag": {
+        "abbreviated": {
+          "n": 14,
+          "top1": 1.0
+        },
+        "clean": {
+          "n": 8,
+          "top1": 0.875
+        },
+        "noisy": {
+          "n": 3,
+          "top1": 1.0
+        },
+        "swahili": {
+          "n": 9,
+          "top1": 1.0
+        }
+      },
+      "errors": [
+        {
+          "id": "h03",
+          "text": "pembe ugali flour 2kg",
+          "expected": "SKU003",
+          "predicted": "SKU006",
+          "confidence": 0.2977
+        }
+      ],
+      "sweep": [
+        {
+          "threshold": 0.3,
+          "coverage": 0.8333333333333334,
+          "precision": 0.8857142857142857
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.7142857142857143,
+          "precision": 0.8666666666666667
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.5952380952380952,
+          "precision": 0.88
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.4523809523809524,
+          "precision": 0.9473684210526315
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.42857142857142855,
+          "precision": 0.9444444444444444
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.42857142857142855,
+          "precision": 0.9444444444444444
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.42857142857142855,
+          "precision": 0.9444444444444444
+        }
+      ],
+      "operating_point": {
+        "threshold": 0.9997634018535944,
+        "coverage": 0.23809523809523808
+      }
+    }
+  }
+}
